@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import raw from '../data/portfolio.json'
 import { clamp } from '../utils/asset'
 import { HOME, buildTree, complete, run, showPath } from '../utils/terminalFiles'
 
@@ -29,8 +30,9 @@ const Guide = () => (
   </div>
 )
 
-export default function Terminal({ title, projects, journey, interests }) {
-  const tree = useMemo(() => buildTree({ projects, journey, interests }), [projects, journey, interests])
+const tree = buildTree(raw) // the folders and files, from projects, journey and interests
+
+export default function Terminal({ title }) {
   const [open, setOpen] = useState(false) // starts minimized, visible as a launcher
   const [collapsed, setCollapsed] = useState(false)
   const [cwd, setCwd] = useState(HOME)
