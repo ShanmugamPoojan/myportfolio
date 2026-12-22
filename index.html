@@ -1,22 +1,35 @@
 <!doctype html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@400..800&family=Chewy&display=swap"
-    rel="stylesheet">
-  <title>Vite + React</title>
-  <script type="module" crossorigin src="/myportfolio/assets/index-DF1G6LJl.js"></script>
-  <link rel="stylesheet" crossorigin href="/myportfolio/assets/index-CBelOT3l.css">
-</head>
-
-<body>
-  <div id="root"></div>
-</body>
-
+<html lang="en" data-theme="red">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Shanmugam Poojan S | Software Developer</title>
+    <meta name="description" content="Portfolio of Shanmugam Poojan S, a full stack developer building beautiful and interactive web experiences with React and Node.js." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shanmugam Poojan S | Full Stack Developer" />
+    <meta property="og:description" content="Building beautiful and interactive web experiences with React, Node.js and modern web technologies." />
+    <link rel="icon" type="image/svg+xml" href="/myportfolio/assets/manga-logo.svg" />
+    <link rel="apple-touch-icon" href="/myportfolio/assets/manga-logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=JetBrains+Mono:wght@400;500&family=Karla:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        document.documentElement.dataset.theme = ['black', 'blue', 'yellow', 'pink'].find((t) => t === localStorage.getItem('pf-look')) || 'red'
+      } catch (e) {
+        document.documentElement.dataset.theme = 'red'
+      }
+    </script>
+    <script type="module" crossorigin src="/myportfolio/assets/index-DCVHeAqO.js"></script>
+    <link rel="stylesheet" crossorigin href="/myportfolio/assets/index-ak_35Yx-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript to run. Please enable it in your browser.</noscript>
+  </body>
 </html>
