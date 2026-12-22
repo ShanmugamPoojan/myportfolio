@@ -1,0 +1,178 @@
+/* The colour themes behind the round button. Red, the default, is in base.css.
+   Every theme keeps the same design and only swaps these variables. */
+:root[data-theme='black'] {
+  color-scheme: dark;
+  --ink: #ffffff;
+  --shade: #55555e;
+  --bg: #0c0c0e;
+  --bg2: #17171a;
+  --card: #17171a;
+  --line: #ffffff;
+  --line2: #ffffff;
+  --hl: #ff4058;
+  --text: #ffffff;
+  --muted: #c6c6cc;
+  --accent: #ff4058;
+  --on-accent: #0b0b0b;
+  --glow: rgba(255, 64, 88, 0.1);
+  --navbg: #ffffff;
+  --navtext: #0b0b0b;
+  --navborder: #ffffff;
+  --dots: 255, 255, 255;
+  --plane: #ff6074 #d90429 #7a0016;
+  --c-text: #ffffff;
+  --c-muted: #c6c6cc;
+  --c-accent: #ff4058;
+  --c-on-accent: #0b0b0b;
+  --c-chip: #0b0b0b;
+}
+
+:root[data-theme='blue'] {
+  color-scheme: dark;
+  --bg: #2450f5;
+  --hl: #ffe14d;
+  --text: #ffffff;
+  --muted: #e6ecff;
+  --accent: #ffe14d;
+  --on-accent: #0b0b0b;
+  --glow: rgba(36, 80, 245, 0.08);
+  --ind: #ffe14d;
+  --indtext: #0b0b0b;
+  --dots: 8, 22, 120;
+  --plane: #fff3a3 #ffd60a #b38600;
+  --c-accent: #1f45dd;
+  --foot: #ffe14d;
+  --foot-text: #0b0b0b;
+  --foot-accent: #1f45dd;
+}
+
+:root[data-theme='yellow'] {
+  --bg: #ffd60a;
+  --hl: #5b17d6;
+  --muted: #35300a;
+  --accent: #5b17d6;
+  --glow: rgba(91, 23, 214, 0.08);
+  --ind: #5b17d6;
+  --dots: 240, 90, 0;
+  --plane: #8d4bff #5b17d6 #2c0878;
+  --shout: #ff8fc0;
+  --c-accent: #5b17d6;
+  --foot: #5b17d6;
+  --foot-accent: #ffd60a;
+}
+
+:root[data-theme='pink'] {
+  --bg: #ff6fae;
+  --hl: #1b1bb3;
+  --muted: #3a0a22;
+  --accent: #1b1bb3;
+  --glow: rgba(27, 27, 179, 0.08);
+  --ind: #ff6fae;
+  --indtext: #0b0b0b;
+  --dots: 190, 0, 95;
+  --plane: #4b4bff #1b1bb3 #0a0a5c;
+  --c-accent: #1b1bb3;
+  --foot: #1b1bb3;
+  --foot-accent: #ff9cc8;
+}
+
+/* Cards and plain buttons read their own colours, so they stay clear on a coloured page */
+.wcard,
+.card,
+.ach li,
+.mbtn,
+.btn:not(.btn--primary) {
+  --text: var(--c-text);
+  --muted: var(--c-muted);
+  --accent: var(--c-accent);
+  --on-accent: var(--c-on-accent);
+  color: var(--text);
+}
+
+/* Book covers: five colours per theme, none close to the page colour of that theme.
+   For each: the cover, the badge behind the icon, and the title. */
+:root {
+  --b0: #d90429;
+  --b0-art: #ffd60a;
+  --b0-text: #ffffff;
+  --b1: #ffd60a;
+  --b1-art: #ff5a3c;
+  --b1-text: #0b0b0b;
+  --b2: #2450f5;
+  --b2-art: #ff9cc8;
+  --b2-text: #ffffff;
+  --b3: #12a594;
+  --b3-art: #ffe14d;
+  --b3-text: #0b0b0b;
+  --b4: #ff8fc0;
+  --b4-art: #2450f5;
+  --b4-text: #0b0b0b;
+}
+:root[data-theme='black'] {
+  --b0: #ff4058;
+  --b0-art: #ffe14d;
+  --b0-text: #0b0b0b;
+  --b1: #ffe14d;
+  --b1-art: #ff4058;
+  --b1-text: #0b0b0b;
+  --b2: #4cc9f0;
+  --b2-art: #ff8fc0;
+  --b2-text: #0b0b0b;
+  --b3: #f4f4f4;
+  --b3-art: #ff4058;
+  --b3-text: #0b0b0b;
+  --b4: #ff9f43;
+  --b4-art: #4cc9f0;
+  --b4-text: #0b0b0b;
+}
+:root[data-theme='blue'] {
+  --b0: #ffe14d;
+  --b0-art: #ff5a4d;
+  --b0-text: #0b0b0b;
+  --b1: #ff5a4d;
+  --b1-art: #ffe14d;
+  --b1-text: #0b0b0b;
+  --b2: #ffffff;
+  --b2-art: #ff9cc8;
+  --b2-text: #0b0b0b;
+  --b3: #ff9cc8;
+  --b3-art: #ffe14d;
+  --b3-text: #0b0b0b;
+  --b4: #7ee081;
+  --b4-art: #ff5a4d;
+  --b4-text: #0b0b0b;
+}
+:root[data-theme='yellow'] {
+  --b0: #5b17d6;
+  --b0-art: #ff8fc0;
+  --b0-text: #ffffff;
+  --b1: #e0142f;
+  --b1-art: #7de0ff;
+  --b1-text: #ffffff;
+  --b2: #ffffff;
+  --b2-art: #a06bff;
+  --b2-text: #0b0b0b;
+  --b3: #0f8a8a;
+  --b3-art: #ff9f8a;
+  --b3-text: #ffffff;
+  --b4: #1f45dd;
+  --b4-art: #ff8fc0;
+  --b4-text: #ffffff;
+}
+:root[data-theme='pink'] {
+  --b0: #1b1bb3;
+  --b0-art: #ffe14d;
+  --b0-text: #ffffff;
+  --b1: #ffe14d;
+  --b1-art: #3d6bff;
+  --b1-text: #0b0b0b;
+  --b2: #ffffff;
+  --b2-art: #ffb300;
+  --b2-text: #0b0b0b;
+  --b3: #2ec4b6;
+  --b3-art: #ffe14d;
+  --b3-text: #0b0b0b;
+  --b4: #8b3df0;
+  --b4-art: #ffe14d;
+  --b4-text: #ffffff;
+}

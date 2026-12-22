@@ -1,0 +1,503 @@
+{
+  "navigation": {
+    "brand": "Shanmugam Poojan S",
+    "links": [
+      {
+        "label": "Home",
+        "target": "top"
+      },
+      {
+        "label": "About",
+        "target": "about"
+      },
+      {
+        "label": "Projects",
+        "target": "projects"
+      },
+      {
+        "label": "My Journey",
+        "target": "journey"
+      },
+      {
+        "label": "More",
+        "target": "more"
+      }
+    ]
+  },
+  "headings": {
+    "about": {
+      "tag": "About me",
+      "title": "Who am *I*?"
+    },
+    "achievements": {
+      "title": "Achievements"
+    },
+    "skills": {
+      "tag": "Projects",
+      "title": "My *skills*",
+      "sub": "Showcasing my best work and technical skills"
+    },
+    "projects": {
+      "title": "My *work*",
+      "sub": "Selected projects"
+    },
+    "journey": {
+      "tag": "Journey",
+      "title": "My *journey*"
+    },
+    "interests": {
+      "tag": "More",
+      "title": "My *interests*",
+      "sub": "Beyond the code"
+    },
+    "story": {
+      "title": "More about *me*",
+      "sub": "The story so far"
+    },
+    "crochet": {
+      "title": "Crochet *gallery*",
+      "sub": "Things I have made with a hook and some yarn"
+    },
+    "books": {
+      "title": "Books I've *read*",
+      "sub": "What I've read so far, sorted by genre"
+    }
+  },
+  "profile": {
+    "name": "Shanmugam Poojan S",
+    "title": "Software Developer",
+    "subtitle": "Software Developer | Creative Problem Solver",
+    "description": "Building beautiful and interactive experience using modern technologies.",
+    "description2": "Building beautiful and interactive experience using modern technologies.",
+    "email": "shanmugam@example.com",
+    "phone": "+91 XXXXXXXXXX",
+    "location": "India"
+  },
+  "home": {
+    "hero": {
+      "tag": "Portfolio",
+      "title": "Hello world,\nI'm *Poojan*",
+      "subtitle": "Software Developer | Creative Problem Solver",
+      "description": "Building beautiful and interactive experience using modern technologies.",
+      "buttons": [
+        {
+          "label": "View my work",
+          "link": "#projects"
+        },
+        {
+          "label": "My journey",
+          "link": "#journey"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Hello there!",
+          "style": "talk"
+        },
+        {
+          "text": "I can see you",
+          "style": "talk"
+        },
+        {
+          "text": "Welcome to\nmy portfolio",
+          "style": "talk"
+        },
+        {
+          "text": "Psst…\nscroll down",
+          "style": "whisper"
+        },
+        {
+          "text": "Yes, I'm\nwatching you",
+          "style": "shout"
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "Who am I?",
+    "intro": "I'm a passionate software developer from India with a love for creating beautiful, functional web experiences. I specialize in modern web technologies and am always eager to learn new things.",
+    "interests": "When I'm not coding, I enjoy exploring new technologies, sharing knowledge, and building products that solve real-world problems.",
+    "photo": "journey/my-portrait.webp",
+    "story": {
+      "images": [
+        "journey/about_jssstu1.webp",
+        "journey/about_internship1.webp",
+        "journey/about_ellucian1.webp"
+      ],
+      "paragraphs": [
+        "My journey into technology began with a natural curiosity about computers and a desire to explore new things. I have always been someone who enjoys creating and experimenting, which eventually led me towards web technologies and software development. I completed my Bachelor of Computer Applications (BCA) from JSS Science and Technology University, Mysuru, and I am currently pursuing my Master of Computer Applications (MCA) from Jain University, Bengaluru, with a specialization in Cloud Computing. I am passionate about building new and creative things, learning new technologies, and continuously expanding my knowledge.",
+        "My strongest technical areas currently include Full Stack Development, JavaScript, SQL, and PL/SQL, while I am actively working on strengthening my knowledge in other areas, particularly cloud technologies. Beyond technology, I have a creative side that I enjoy exploring through arts and crafts, crochet, and reading. I also value the time I spend with the people I love. I believe that creativity is not limited to one field—it is a way of thinking that can be applied to both technology and life. My personal philosophy is simple: 'You can, if you think you can.' I believe that confidence, determination, and the willingness to learn can take us further than we initially imagine."
+      ]
+    }
+  },
+  "skillsList": [
+    {
+      "name": "JavaScript",
+      "category": "Language",
+      "description": "Core language used to build interactive, dynamic behavior across every project."
+    },
+    {
+      "name": "React",
+      "category": "Frontend",
+      "description": "Component-based library used to build fast, reusable user interfaces."
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "description": "JavaScript runtime used to build scalable server-side applications and APIs."
+    },
+    {
+      "name": "MongoDB",
+      "category": "Database",
+      "description": "NoSQL database used for flexible, document-based data storage."
+    },
+    {
+      "name": "CSS/HTML",
+      "category": "Frontend",
+      "description": "Foundational markup and styling used to structure and design every page."
+    },
+    {
+      "name": "Git",
+      "category": "Tools",
+      "description": "Version control system used to track changes and collaborate on code."
+    },
+    {
+      "name": "REST API",
+      "category": "Backend",
+      "description": "Designing and consuming APIs for client-server communication."
+    },
+    {
+      "name": "MySQL",
+      "category": "Database",
+      "description": "Relational database used for structured, query-based data storage."
+    }
+  ],
+  "skillsInitialVisible": 4,
+  "projects": [
+    {
+      "title": "Host Finder",
+      "description": "Online local accommodation finder.",
+      "tags": [
+        "React",
+        "REST API",
+        "Node JS",
+        "MySQL",
+        "AWS"
+      ],
+      "image": "projects/hostfinder.png",
+      "link": "https://github.com/shanmugampos/hostfinder"
+    }
+  ],
+  "journeyIntro": "My journey into the world of technology has been shaped by curiosity, determination, and a desire to create something of my own. From the beginning of my educational journey, I was interested in computers and technology. I was also one of the brighter students in my class and always had a curiosity to explore new things. ",
+  "journey": [
+    {
+      "id": 0,
+      "section": "journey",
+      "title": "The Beginning",
+      "subTitle": "Stepping into the world of Computer Science",
+      "duration": "2020",
+      "description": [
+        "After finishing school, it was time for me to make one of the biggest decisions of my life: choosing a career path. It's strange how we're expected to make a decision that could shape our entire future at an age when we're still figuring ourselves out. I was just like any other student, unsure of what life had in store for me. With little knowledge of the world of technology, I decided to pursue Computer Science as my major. Moving to a new city for college was a big step. Everything felt unfamiliar, from the people and places to the experiences waiting ahead. And just like that, my beautifully chaotic journey began, filled with unexpected adventures, wonderful friendships, countless memories, and moments I'll cherish forever."
+      ]
+    },
+    {
+      "id": 1,
+      "section": "journey",
+      "title": "Pre University College",
+      "subTitle": "Sadvidya Semi, Mysore",
+      "duration": "2020 - 2022",
+      "description": [
+        "As I started learning more about computers, my curiosity and interest in technology began to grow. What initially started as just another subject slowly turned into something I genuinely enjoyed. I began exploring things and tried to understand how things worked behind the scenes. Although the learning curve was quite steep in the beginning, I managed to catch up pretty quickly. With this I started gaining confidence in the career path I had chosen, and I was excited to see where this journey would take me. Although I had an opportunity to pursue engineering, I chose a different path: a Bachelor of Computer Applications."
+      ]
+    },
+    {
+      "id": 2,
+      "section": "journey",
+      "title": "Bachelor of Computer Applications",
+      "subTitle": "JSS Science and Technology University, Mysore",
+      "duration": "Aug 2022 - Jun 2025",
+      "description": [
+        "Then came college, a whole new chapter filled with opportunities, experiences, and discoveries. It was during these years that I finally got the chance to put what I had learned into practice and gain hands-on experience with different technologies. That exposure completely changed the way I looked at things."
+      ],
+      "image": [
+        "journey/about_jssstu1.webp",
+        "journey/about_jssstu2.webp",
+        "journey/about_jssstu3.webp",
+        "journey/about_jssstu5.webp",
+        "journey/about_jssstu4.webp"
+      ]
+    },
+    {
+      "id": 3,
+      "section": "journey",
+      "title": "Technical Intern",
+      "subTitle": "Ellucian Higher Education Solutions, Bengaluru",
+      "duration": "Jan 2025 - Aug 2025",
+      "description": [
+        "When I finally stepped into the corporate world and started working on real-world projects, I began to understand how things actually work beyond the classroom. I quickly realized that the real world is far more complex than what we imagine as students. During our internship, everything was new to us. We were all exploring unfamiliar technologies and concepts, figuring things out as we went along."
+      ],
+      "image": [
+        "journey/about_internship1.webp",
+        "journey/about_internship2.webp",
+        "journey/about_internship3.webp",
+        "journey/about_internship4.webp",
+        "journey/about_internship5.webp"
+      ]
+    },
+    {
+      "id": 4,
+      "section": "journey",
+      "title": "Associate Technical Consultant",
+      "subTitle": "Ellucian Higher Education Solutions, Bengaluru",
+      "duration": "Jul 2025 - Present",
+      "description": [
+        "Every project brought something new, and with every challenge, I gained a better understanding of how technology works in practice. There were so many things to consider, from understanding business requirements and collaborating with different teams to finding solutions that work in real-world scenarios. The best part was that as a team we were learning and growing together, helping each other overcome challenges and celebrating even the smallest achievements."
+      ],
+      "image": [
+        "journey/about_ellucian1.webp",
+        "journey/about_ellucian3.webp",
+        "journey/about_ellucian4.webp",
+        "journey/about_ellucian5.webp",
+        "journey/about_ellucian6.webp"
+      ]
+    }
+  ],
+  "journeyNotes": {
+    "start": "Where it all began",
+    "startSub": "It all started with curiosity.",
+    "end": "Excited for what's next",
+    "endSub": "The journey continues. Still learning, still building."
+  },
+  "story": [
+    "I'm not the most expressive person, but I've tried my best to sum myself up here. Enjoy reading about me!",
+    "I'm an ambivert, a little bit of an introvert and a little bit of an extrovert, depending on the company. I've always believed that life can never be boring when you're surrounded by the right people. And thanks to my amazing family and friends, my life has been anything but boring!",
+    "My journey into the world of technology started with curiosity about computers and how things work. After school I had the grades to pursue engineering, but I chose a different path: a Bachelor of Computer Applications at JSS Science and Technology University, Mysuru. It was a conscious decision (please dont ask me why), and I did not want my degree to define my limitations.",
+    "Looking back, I'm so glad I made that decision. It introduced me to some incredible people and gave me experiences and memories that I'll cherish forever. I can confidently say that college life has been the best chapter of my life so far. While many people wish they could go back to their school days, I'd happily relive my college days over and over again. College also marked the beginning of my professional journey. I secured an on-campus internship at Ellucian Higher Education Solutions, Bengaluru, and after completing my BCA, I officially joined Ellucian as an Associate Technical Consultant.",
+    "Today I work as an Associate Technical Consultant at Ellucian Higher Education Solutions in Bengaluru, and I am pursuing my Master of Computer Applications in Cloud Computing at Jain University. Full Stack development, JavaScript, SQL and PL/SQL are where I feel strongest, and I am steadily building my knowledge of cloud technologies. Im excited to see where my journey takes me next",
+    "As much as I enjoy coding and technology, there's something that fascinates me even more: space and the mysteries of the universe. I've always been curious about how things work, from the smallest particles to the vastness of space. The more I learn, the more I realize how much there is still left to discover, and that's what makes it so exciting. To be honest, one of my biggest regrets is not pursuing a career related to space or science. But I guess not every passion has to become a profession. Some interests stay with us simply because we love exploring them, and for me, space will always be one of those.",
+    "I'm also a huge fan of thrillers and mysteries! Whether it's a gripping movie, an exciting TV series, an intriguing anime, or a suspenseful book, I'm always looking for my next mystery to unravel.",
+    "Away from the screen I make things by hand through arts and crafts and crochet, I read novels. I also value the time I spend with the people I love. I believe creativity is not limited to one field, and my philosophy is simple: you can, if you think you can."
+  ],
+  "achievements": [],
+  "interests": [
+    {
+      "name": "Coding",
+      "category": "Tech",
+      "tag": ".build",
+      "description": "Building beautiful and interactive experience using modern technologies.",
+      "icon": "code"
+    },
+    {
+      "name": "Anime",
+      "category": "Fun",
+      "tag": ".watch",
+      "description": "One of the things I love most, and a favourite way to unwind.",
+      "icon": "anime"
+    },
+    {
+      "name": "Space Exploration",
+      "category": "Science",
+      "tag": ".explore",
+      "file": "space.explore",
+      "description": "Stars, planets and the missions that explore them. There is always something new to wonder about.",
+      "icon": "space"
+    },
+    {
+      "name": "Movies",
+      "category": "Fun",
+      "tag": ".watch",
+      "description": "Another favourite way to switch off after a long day.",
+      "icon": "movies"
+    },
+    {
+      "name": "Crochet",
+      "category": "Creative",
+      "tag": ".make",
+      "description": "Making things by hand, part of the creative side I enjoy outside of tech.",
+      "icon": "crochet"
+    },
+    {
+      "name": "Art & Crafts",
+      "category": "Creative",
+      "tag": ".draw",
+      "description": "Drawing and arts and crafts. Creativity is a way of thinking that applies to both technology and life.",
+      "icon": "art"
+    },
+    {
+      "name": "Reading",
+      "category": "Lifestyle",
+      "tag": ".read",
+      "description": "A quiet way to keep learning, imagining and expanding my knowledge.",
+      "icon": "book"
+    }
+  ],
+  "crochet": [
+    {
+      "title": "Evil Eye Charm",
+      "note": "Keychain",
+      "image": "crochet/evil-eye.webp"
+    },
+    {
+      "title": "Peacock Feather Charm",
+      "note": "Keychain",
+      "image": "crochet/peacock-feather.webp"
+    },
+    {
+      "title": "Flower Crown Doll",
+      "note": "Reversible doll",
+      "image": "crochet/flower-doll.webp"
+    },
+    {
+      "title": "Rose Bouquet",
+      "note": "Reversible doll",
+      "image": "crochet/rose-bouquet.webp"
+    },
+    {
+      "title": "Red Bear with Heart",
+      "note": "Keychain",
+      "image": "crochet/red-bear.webp"
+    },
+    {
+      "title": "Bucket Hat Bear",
+      "note": "Keychain",
+      "image": "crochet/hat-bear.webp"
+    },
+    {
+      "title": "Spiderman Hanging",
+      "note": "Keychain",
+      "image": "crochet/spider-hanging.webp"
+    },
+    {
+      "title": "Red Bow",
+      "note": "Keychain",
+      "image": "crochet/red-bow.webp"
+    },
+    {
+      "title": "Heart and Bow Charm",
+      "note": "Keychain",
+      "image": "crochet/heart-bow-charm.webp"
+    },
+    {
+      "title": "Love Letter Charm",
+      "note": "Keychain",
+      "image": "crochet/love-letter-charm.webp"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Fiction"
+    },
+    {
+      "title": "Ikigai",
+      "author": "Hector Garcia and Francesc Miralles",
+      "genre": "Self-improvement"
+    },
+    {
+      "title": "Good Girls Guide to Murder",
+      "author": "Holly Jackson",
+      "genre": "Mystery"
+    },
+    {
+      "title": "Good Girls Bad Blood",
+      "author": "Holly Jackson",
+      "genre": "Mystery"
+    },
+    {
+      "title": "As Good as Dead",
+      "author": "Holly Jackson",
+      "genre": "Mystery"
+    },
+    {
+      "title": "Verity",
+      "author": "Colleen Hoover",
+      "genre": "Thriller"
+    },
+    {
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "genre": "Thriller"
+    },
+    {
+      "title": "Power of Your Subconscious Mind",
+      "author": "Joseph Murphy",
+      "genre": "Self-improvement"
+    },
+    {
+      "title": "Everyone Has A Story",
+      "author": "Savi Sharma",
+      "genre": "Romance"
+    },
+    {
+      "title": "One Night at the Call Center",
+      "author": "Chetan Bhagat",
+      "genre": "Romance"
+    },
+    {
+      "title": "One Arranged Murder",
+      "author": "Chetan Bhagat",
+      "genre": "Mystery"
+    },
+    {
+      "title": "You are the Best Wife",
+      "author": "Ajay K. Pandey",
+      "genre": "Romance"
+    },
+    {
+      "title": "You are the Best Friend",
+      "author": "Ajay K. Pandey",
+      "genre": "Romance"
+    },
+    {
+      "title": "The Art of Not Overthinking",
+      "author": "Shaurya Kapoor",
+      "genre": "Self-improvement"
+    },
+    {
+      "title": "The Valmiki Ramayana",
+      "author": "Bibek Debroy",
+      "genre": "Self-improvement"
+    }
+  ],
+  "terminal": {
+    "title": "poojan@quick-infos ~ %",
+    "speed": {
+      "command": 115,
+      "output": 80,
+      "pause": 750,
+      "restart": 7000
+    },
+    "lines": [
+      "$ const developer = 'Poojan';",
+      "$ cd developer/life/interests",
+      "$ ls",
+      "i love coding.build",
+      "i love anime.watch",
+      "i love movies.watch",
+      "i love crochet.make",
+      "i love art.draw",
+      "i love you.flirt",
+      ": ) // just kidding",
+      "$ repeat"
+    ]
+  },
+  "social": [
+    {
+      "label": "GitHub",
+      "link": "https://github.com/ShanmugamPoojan"
+    },
+    {
+      "label": "LinkedIn",
+      "link": "https://linkedin.com/in/shanmugam-poojan-s-06178b294/"
+    },
+    {
+      "label": "Email",
+      "link": "mailto:shanmugampoojan23@gmail.com"
+    }
+  ],
+  "footer": {
+    "quote": "You can, if you *think you can*!",
+    "note": "Made with love by Shanmugam Poojan <3"
+  }
+}

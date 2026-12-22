@@ -1,0 +1,278 @@
+/* Floating terminal + launcher (starts minimized) */
+.term {
+  position: fixed;
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  margin-bottom: var(--keyboard, 0px); /* set in Terminal.jsx while a phone keyboard is open */
+  z-index: 60;
+  width: min(520px, calc(100vw - 32px));
+  border-radius: 14px;
+  background: #0e0e10;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(24px) scale(0.92);
+  transform-origin: bottom right;
+  transition: opacity 0.35s, transform 0.45s var(--spring), visibility 0s 0.45s;
+}
+.term.open {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.35s, transform 0.55s var(--spring), visibility 0s;
+}
+.term .bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #18181b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+.dots {
+  display: flex;
+  gap: 7px;
+}
+.dot {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.dot::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+}
+.dot--r {
+  background: #ff5f57;
+}
+.dot--y {
+  background: #febc2e;
+}
+.dot--g {
+  background: #28c840;
+}
+.bar__title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--code);
+  font-size: 12px;
+  color: #8d8d93;
+}
+.tmin {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: transparent;
+  color: #cfcfd2;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.tmin:hover {
+  background: #2a2a30;
+  color: #fff;
+}
+.term .body {
+  padding: 16px 18px;
+  height: max(90px, min(320px, 52vh, calc(100dvh - var(--keyboard, 0px) - 200px)));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-family: var(--code);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cfcfd2;
+  cursor: text;
+}
+.term.min .body,
+.term.min .tbar {
+  display: none;
+}
+.line {
+  min-height: 1.6em;
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+
+/* Colours, like a Linux terminal: folders blue, files green, errors red */
+.tdir {
+  color: #6cb6ff;
+  font-weight: 700;
+}
+.tfile {
+  color: #7ee787;
+}
+.terr {
+  color: #ff8f87;
+}
+
+.tguide {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+}
+.tguide p {
+  margin: 0 0 8px;
+}
+.tguide dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 18px;
+  margin: 0;
+}
+.tguide dt {
+  color: #f5efde;
+}
+.tguide dd {
+  margin: 0;
+  color: #a5a5ab;
+}
+
+.tlist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+}
+.tlist button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 700;
+  color: #6cb6ff;
+  cursor: pointer;
+}
+.tlist button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tinput {
+  display: flex;
+  align-items: baseline;
+  margin: 0;
+}
+.tinput .tprompt {
+  flex: none;
+  white-space: pre;
+}
+.tinput input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  font: inherit;
+  color: #f5efde;
+  caret-color: #f5efde;
+}
+.tinput input::placeholder {
+  color: #7d7d84;
+  opacity: 1;
+}
+
+/* Always visible: tap the commands, and what the colours mean */
+.tbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: #18181b;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--code);
+  font-size: 13px;
+}
+.tbar button {
+  min-height: 32px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  background: transparent;
+  font: inherit;
+  color: #f5efde;
+  cursor: pointer;
+}
+.tbar button:hover {
+  background: #2a2a30;
+}
+.tkey {
+  display: flex;
+  gap: 14px;
+  margin-left: auto;
+}
+
+/* Below 16px, iPhones zoom the page when the field is tapped */
+@media (pointer: coarse) {
+  .tinput input {
+    font-size: 16px;
+  }
+  .tinput input::placeholder {
+    font-size: 0.85em;
+  }
+  .tbar button {
+    min-height: 40px;
+  }
+  .tlist {
+    row-gap: 8px;
+  }
+}
+
+.tlaunch {
+  position: fixed;
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 46px;
+  padding: 0 18px 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: #0e0e10;
+  color: #f5efde;
+  font-family: var(--code);
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transform: translateY(12px) scale(0.9);
+  pointer-events: none;
+  transition: opacity 0.35s, transform 0.5s var(--spring), border-color 0.2s;
+}
+.tlaunch.on {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+  animation: launcher-in 0.7s var(--spring) 0.6s backwards;
+}
+.tlaunch:hover {
+  border-color: #f5efde;
+}
+.tlaunch__icon {
+  font-weight: 500;
+  color: #f5efde;
+}
+@keyframes launcher-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.85);
+  }
+}

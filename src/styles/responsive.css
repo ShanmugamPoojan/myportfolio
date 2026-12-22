@@ -1,0 +1,172 @@
+/* All breakpoints live here (desktop-first). */
+
+/* Large screens */
+@media (min-width: 1600px) {
+  :root {
+    --maxw: 1180px;
+  }
+}
+
+/* Hero: heading on the left, open sky for the plane on the right */
+@media (min-width: 1000px) {
+  .hero {
+    justify-content: center;
+    padding-top: 110px;
+    padding-bottom: 70px;
+  }
+  .hero h1 {
+    font-size: clamp(84px, 9vw, 136px);
+  }
+}
+
+/* Laptops / tablets landscape */
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablets */
+@media (max-width: 860px) {
+  .about {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portrait {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+  .cols {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .cols::before {
+    display: none;
+  }
+  .project {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chapter__body.has-media {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .has-media .chapter__more {
+    margin-top: 0;
+  }
+  .route {
+    gap: 80px;
+  }
+  .route .wcard {
+    width: calc(100% - 56px);
+  }
+}
+
+/* Large phones */
+@media (max-width: 700px) {
+  .mosaic--n3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mosaic--n3 .tile {
+    aspect-ratio: 1;
+  }
+  .mosaic--n3 .tile:first-child {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Phones: theme toggle moves to the bottom-left to leave room for the nav */
+@media (max-width: 640px) {
+  .theme {
+    top: auto;
+    right: auto;
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    left: calc(20px + env(safe-area-inset-left, 0px));
+  }
+  .term {
+    right: calc(16px + env(safe-area-inset-right, 0px));
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+    width: calc(100vw - 32px);
+    max-width: 370px;
+  }
+  .tlaunch {
+    right: calc(16px + env(safe-area-inset-right, 0px));
+  }
+}
+
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .btn {
+    padding: 12px 22px;
+  }
+}
+
+@media (max-width: 420px) {
+  .route .wcard {
+    width: calc(100% - 44px);
+  }
+  .mosaic--n5 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mosaic--n5 .tile:nth-child(n + 2) {
+    aspect-ratio: 4 / 3;
+  }
+  .term .body {
+    font-size: 12.5px;
+    padding: 14px 16px;
+  }
+  .tlaunch__label {
+    display: none;
+  }
+  .tlaunch {
+    padding: 0 16px;
+  }
+}
+
+
+
+/* Short landscape screens (phones on their side) */
+@media (max-height: 560px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding-top: 120px;
+  }
+  .hero h1 {
+    font-size: 64px;
+  }
+}
+
+/* Touch devices: no hover lift */
+@media (hover: none) {
+  .card:hover,
+  .btn:hover,
+  .theme:hover {
+    transform: none;
+  }
+  .tile:hover img,
+  .wcard:hover .project__img img {
+    transform: none;
+    filter: none;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+  .rv {
+    opacity: 1;
+    transform: none;
+  }
+}

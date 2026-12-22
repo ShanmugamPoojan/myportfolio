@@ -1,0 +1,228 @@
+/* Design tokens, reset and shared primitives */
+:root {
+  color-scheme: light;
+  --ink: #0b0b0b; /* outlines, hard shadows, dot shading */
+  --shade: #0b0b0b;
+  --bg: #ffffff;
+  --bg2: #ffffff;
+  --card: #ffffff;
+  --line: #0b0b0b;
+  --line2: #0b0b0b;
+  --hl: #d90429;
+  --text: #0b0b0b;
+  --muted: #38383c;
+  --accent: #d90429;
+  --on-accent: #ffffff;
+  --glow: rgba(217, 4, 41, 0.06);
+  --ind: #d90429;
+  --indtext: #ffffff;
+  --navbg: #0b0b0b;
+  --navtext: #ffffff;
+  --navborder: #0b0b0b;
+  --dots: 11, 11, 11;
+  --plane: #ff3650 #c40021 #5e0010; /* top, underside, fold */
+  --shout: #ffe14d; /* the loud speech balloon */
+
+  /* cards and buttons, which can differ from the page */
+  --c-text: #0b0b0b;
+  --c-muted: #38383c;
+  --c-accent: #d90429;
+  --c-on-accent: #ffffff;
+  --c-chip: #ffffff;
+
+  --foot: #d90429;
+  --foot-text: #ffffff;
+  --foot-accent: #0b0b0b;
+
+  --display: 'Dela Gothic One', Impact, 'Arial Black', sans-serif;
+  --sans: 'Karla', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --mono: var(--sans);
+  --code: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --pad: clamp(16px, 4vw, 24px);
+  --maxw: 1080px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --spring: cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background 0.5s, color 0.5s;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+img {
+  display: block;
+}
+button {
+  font: inherit;
+  color: inherit;
+}
+a {
+  color: inherit;
+}
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Layout */
+.wrap {
+  width: 100%;
+  max-width: calc(var(--maxw) + 2 * var(--pad));
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.sec {
+  position: relative;
+  z-index: 1;
+  padding: clamp(64px, 10vw, 110px) 0;
+}
+.center {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+/* Typography */
+.tag {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.sec h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(36px, 7vw, 64px);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin: 0 0 14px;
+}
+.sec h2 em,
+.footer h2 em {
+  font-style: italic;
+  color: var(--accent);
+}
+.h2--gap {
+  margin-top: clamp(64px, 10vw, 104px) !important;
+}
+.sub {
+  color: var(--muted);
+  max-width: 480px;
+  margin: 0 0 clamp(28px, 5vw, 48px);
+}
+.sub--wide {
+  max-width: 720px;
+}
+.h3s {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(28px, 4.5vw, 36px);
+  margin: clamp(32px, 6vw, 48px) 0 18px;
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.btn {
+  display: inline-block;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  color: var(--text);
+  transition: border-color 0.25s, transform 0.25s, background 0.25s;
+}
+.btn:hover {
+  border-color: var(--line2);
+  transform: translateY(-2px);
+}
+.btn--primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+.mbtn {
+  font-family: var(--mono);
+  font-size: 13px;
+  background: transparent;
+  border: 1px solid var(--line2);
+  border-radius: 999px;
+  padding: 9px 20px;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+.mbtn:hover {
+  background: var(--ind);
+  color: var(--indtext);
+  border-color: var(--ind);
+}
+
+/* Scroll reveal */
+.rv {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease) var(--d, 0ms), transform 0.8s var(--ease) var(--d, 0ms);
+}
+.rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Animated background */
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.bg canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
