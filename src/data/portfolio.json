@@ -333,16 +333,6 @@
   ],
   "crochet": [
     {
-      "title": "Evil Eye Charm",
-      "note": "Keychain",
-      "image": "crochet/evil-eye.webp"
-    },
-    {
-      "title": "Peacock Feather Charm",
-      "note": "Keychain",
-      "image": "crochet/peacock-feather.webp"
-    },
-    {
       "title": "Flower Crown Doll",
       "note": "Reversible doll",
       "image": "crochet/flower-doll.webp"
@@ -381,6 +371,31 @@
       "title": "Love Letter Charm",
       "note": "Keychain",
       "image": "crochet/love-letter-charm.webp"
+    },
+    {
+      "title": "Cat Ear hairclips",
+      "note": "Hairclip",
+      "image": "crochet/cat-ear-clips.webp"
+    },
+    {
+      "title": "Black Bow",
+      "note": "Hairclip",
+      "image": "crochet/black-bow.webp"
+    },
+    {
+      "title": "Pink Bandana",
+      "note": "Bandana",
+      "image": "crochet/pink-bandana.webp"
+    },
+    {
+      "title": "Sunflower Doll",
+      "note": "Reversible doll",
+      "image": "crochet/sunflower-doll.webp"
+    },
+    {
+      "title": "Sunflower Doll",
+      "note": "Reversible doll",
+      "image": "crochet/sunflower-top.webp"
     }
   ],
   "books": [

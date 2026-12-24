@@ -176,3 +176,41 @@
   --b4-art: #ffe14d;
   --b4-text: #ffffff;
 }
+
+/* Declaring the main variables as colours lets them fade from one theme to the next.
+   A browser that can't do this simply switches at once. */
+@property --bg { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --bg2 { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --card { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --text { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --muted { syntax: '<color>'; inherits: true; initial-value: #38383c; }
+@property --accent { syntax: '<color>'; inherits: true; initial-value: #d90429; }
+@property --on-accent { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --ink { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --shade { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --line { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --line2 { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --hl { syntax: '<color>'; inherits: true; initial-value: #d90429; }
+@property --ind { syntax: '<color>'; inherits: true; initial-value: #d90429; }
+@property --indtext { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --navbg { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --navtext { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --navborder { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --c-text { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --c-muted { syntax: '<color>'; inherits: true; initial-value: #38383c; }
+@property --c-accent { syntax: '<color>'; inherits: true; initial-value: #d90429; }
+@property --c-on-accent { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --c-chip { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --foot { syntax: '<color>'; inherits: true; initial-value: #d90429; }
+@property --foot-text { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
+@property --foot-accent { syntax: '<color>'; inherits: true; initial-value: #0b0b0b; }
+@property --shout { syntax: '<color>'; inherits: true; initial-value: #ffe14d; }
+:root {
+  transition-property: --bg, --bg2, --card, --text, --muted, --accent, --on-accent, --ink, --shade, --line, --line2, --hl, --ind, --indtext, --navbg, --navtext, --navborder, --c-text, --c-muted, --c-accent, --c-on-accent, --c-chip, --foot, --foot-text, --foot-accent, --shout;
+  transition-duration: 0.45s;
+  transition-timing-function: ease;
+}
+/* The variables fade by themselves, so the page must not add its own delay on top */
+body {
+  transition: none;
+}
